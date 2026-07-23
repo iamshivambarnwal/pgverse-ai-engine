@@ -1,0 +1,15 @@
+# Core web framework
+fastapi
+uvicorn[standard]
+python-multipart
+websockets
+python-dotenv
+pydantic
+
+# AI providers
+openai
+faster-whisper
+
+# GPU stack (installed separately on the GPU server via the CUDA index,
+# kept here for reference - see Section 9.2 of the build plan):
+# torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
